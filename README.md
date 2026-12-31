@@ -15,7 +15,7 @@ I build fast static sites as well as WordPress sites, and I write custom PHP, Ja
 
 ## Production case study: redriverclimbingguides.com
 
-I built [redriverclimbingguides.com](https://redriverclimbingguides.com/) in 2019, a WordPress and Elementor site for Red River Climbing Guides, and I have maintained it since, including the 2026 remodel. The speed, SEO and tracking work included:
+In 2019, I built [redriverclimbingguides.com](https://redriverclimbingguides.com/), a WordPress and Elementor site for Red River Climbing Guides. I have maintained and remodeled the site since then, and that work includes the 2026 remodel. The speed, SEO and tracking work included:
 
 - Responsive hero image preloads and LCP image priority fixes
 - Removing unused fonts and a duplicate Google tag
